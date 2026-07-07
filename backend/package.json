@@ -1,0 +1,10 @@
+{
+  "name": "ai-project-manager-backend",
+  "private": true,
+  "scripts": {
+    "dev": "python -m uvicorn app.main:app --reload --port 8000",
+    "migrate": "python migrate.py",
+    "setup": "pip install -r requirements.txt && python migrate.py",
+    "test:acceptance": "python acceptance_test.py"
+  }
+}
